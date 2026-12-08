@@ -1,0 +1,5 @@
+mapResource = 
+{
+	["ResKey_Action_9"] = "Moose.lua",
+	["ResKey_Action_11"] = "RedGCI - 020 - 2v2.lua",
+} -- end of mapResource

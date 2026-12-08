@@ -1,0 +1,17 @@
+dictionary = 
+{
+	["DictKey_ActionText_10"] = "",
+	["DictKey_descriptionNeutralsTask_4"] = "",
+	["DictKey_sortie_5"] = "RedGCI - 100 - Dispatcher",
+	["DictKey_descriptionText_1"] = "Warsaw Pact style GCI with MOOSE REDGCIDISPATCHER.\
+\
+An EWR near Nalchik feeds the radar picture. Two AI MiG-29 hold CAP. Contacts are announced on the dispatcher frequency and a pair is sent out; the GCI controller then guides the fighters by voice.\
+\
+F10 > RedGCI Demo > Spawn 1 bogey / Spawn 2 bogeys starts F-4E coming in from the south.",
+	["DictKey_descriptionBlueTask_3"] = "",
+	["DictKey_ActionText_8"] = "",
+	["DictKey_ActionText_7"] = "RedGCI demo started. F10 > RedGCI Demo to spawn bogeys.",
+	["DictKey_descriptionRedTask_2"] = "Take the MiG-29 at Nalchik (optional). Human pilots in the air are dispatched first.\
+\
+Radio presets: channel 1 = dispatcher 124 AM, channels 2-11 = GCI 125.0 to 129.5 AM in 0.5 MHz steps. The dispatch call on channel 1 tells you your GCI channel. Fly the heading, altitude and speed the controller gives you; radar on, lock and weapons free come from the controller.",
+} -- end of dictionary

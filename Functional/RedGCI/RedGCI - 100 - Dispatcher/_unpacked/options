@@ -1,0 +1,776 @@
+options = 
+{
+	["playerName"] = "Apple",
+	["miscellaneous"] = 
+	{
+		["chat_window_at_start"] = false,
+		["TrackIR_external_views"] = false,
+		["f11_free_camera"] = true,
+		["f10_awacs"] = true,
+		["Coordinate_Display"] = "Metric",
+		["accidental_failures"] = false,
+		["autologin"] = true,
+		["show_pilot_body"] = false,
+		["collect_stat"] = false,
+		["synchronize_controls"] = true,
+		["backup"] = true,
+		["headmove"] = false,
+		["f5_nearest_ac"] = true,
+		["F2_view_effects"] = 1,
+		["launcher"] = true,
+		["allow_server_screenshots"] = true,
+		["mgrs_grid_visible"] = true,
+		["backupTime"] = 5,
+		["geo_grid_visible"] = true,
+		["force_feedback_enabled"] = false,
+	}, -- end of ["miscellaneous"]
+	["difficulty"] = 
+	{
+		["fuel"] = false,
+		["spottingDot"] = 3,
+		["miniHUD"] = false,
+		["optionsView"] = "optview_all",
+		["setGlobal"] = true,
+		["avionicsLanguage"] = "english",
+		["cockpitVisualRM"] = true,
+		["map"] = true,
+		["gWarmUp"] = false,
+		["spectatorExternalViews"] = true,
+		["userSnapView"] = true,
+		["iconsTheme"] = "nato",
+		["weapons"] = false,
+		["padlock"] = false,
+		["birds"] = 70,
+		["permitCrash"] = false,
+		["immortal"] = false,
+		["easyCommunication"] = true,
+		["wakeTurbulence"] = true,
+		["easyFlight"] = false,
+		["hideStick"] = true,
+		["radio"] = false,
+		["geffect"] = "realistic",
+		["unrestrictedSATNAV"] = true,
+		["reports"] = true,
+		["tips"] = true,
+		["cockpitStatusBarAllowed"] = false,
+		["autoTrimmer"] = false,
+		["externalViews"] = true,
+		["RBDAI"] = true,
+		["controlsIndicator"] = true,
+		["units"] = "metric",
+		["userMarks"] = true,
+		["labels"] = 3,
+	}, -- end of ["difficulty"]
+	["VR"] = 
+	{
+		["handOffsetZ"] = 0,
+		["enableHMDMask"] = true,
+		["box_mouse_cursor"] = true,
+		["handOffsetY"] = 0,
+		["mirror_crop"] = false,
+		["pointer_use_type"] = 0,
+		["mirror_use_DCS_resolution"] = false,
+		["openxr_eyeGaze"] = false,
+		["hand_controllers_use_throttle"] = true,
+		["hand_controllers_joint_throttle"] = true,
+		["use_mouse"] = true,
+		["openxr_quadView"] = false,
+		["custom_IPD_enable"] = false,
+		["hand_controllers_type"] = 0,
+		["hand_controllers_debug_draw"] = true,
+		["handOffsetX"] = 0,
+		["prefer_built_in_audio"] = true,
+		["pixel_density"] = 1,
+		["hand_controllers_use_stick"] = true,
+		["msaaMaskSize"] = 0.42,
+		["enable"] = false,
+		["interaction_with_grip_only"] = false,
+		["bloom"] = true,
+		["mirror_source"] = 0,
+		["custom_IPD"] = 63.5,
+		["hand_controllers"] = false,
+	}, -- end of ["VR"]
+	["graphics"] = 
+	{
+		["volumetricLights"] = 1,
+		["AA"] = "TAA",
+		["forestDetailsFactor"] = 1,
+		["rainDroplets"] = 0,
+		["LensEffects"] = 0,
+		["heatBlr"] = 1,
+		["anisotropy"] = 2,
+		["water"] = 0,
+		["motionBlurAmount"] = 1,
+		["scaleGui"] = 1,
+		["visibRange"] = "High",
+		["aspect"] = 1.7777777777778,
+		["lights"] = 2,
+		["shadows"] = 3,
+		["MSAA"] = 2,
+		["canopyReflections"] = 0.45,
+		["clutterMaxDistance"] = 1000,
+		["textures"] = 2,
+		["DLSS_PerfQuality"] = 3,
+		["outputGamma"] = 2.2,
+		["forestDistanceFactor"] = 1,
+		["BlurFlatShadows"] = 1,
+		["cockpitGI"] = 1,
+		["terrainTextures"] = "max",
+		["box_mouse_cursor"] = false,
+		["multiMonitorSetup"] = "1camera",
+		["messagesFontScale"] = 1.5,
+		["defaultFOV"] = 78,
+		["shadowTree"] = false,
+		["chimneySmokeDensity"] = 5,
+		["maxFPS"] = 140,
+		["SSS"] = 1,
+		["fullScreen"] = true,
+		["useDeferredShading"] = 1,
+		["effects"] = 3,
+		["Scaling"] = 0.66,
+		["DOF"] = 0,
+		["clouds"] = 2,
+		["sceneryDetailsFactor"] = 1,
+		["Upscaling"] = "FSR",
+		["flatTerrainShadows"] = 0,
+		["LODmult"] = 1,
+		["secondaryShadows"] = 0,
+		["ColorGradingLUT"] = 0,
+		["SSLR"] = 1,
+		["width"] = 2560,
+		["SSAO"] = 1,
+		["Sharpening"] = 0.2,
+		["sync"] = true,
+		["preloadRadius"] = 60000,
+		["height"] = 1440,
+		["motionBlur"] = 0,
+		["ScreenshotExt"] = "jpg",
+		["civTraffic"] = "low",
+	}, -- end of ["graphics"]
+	["plugins"] = 
+	{
+		["Su-25T"] = 
+		{
+			["CPLocalList"] = "default",
+		}, -- end of ["Su-25T"]
+		["VoiceChat"] = 
+		{
+			["use_turn_servers_enabled"] = false,
+		}, -- end of ["VoiceChat"]
+		["AH-64D_BLK_II"] = 
+		{
+			["AH64HmdEye"] = 1,
+			["CPLocalList"] = "default",
+			["AH64BalaclavaCPG"] = true,
+			["AH64PedalsTrimmingMethod"] = 0,
+			["AH64ManTrkRampUpSpeed"] = 5,
+			["AH64CockpitShake"] = 50,
+			["AH64AutoHandover"] = true,
+			["AH64CyclicTrimmingMethod"] = 0,
+			["AH64IhadssMonocleVisible"] = true,
+			["AH64BalaclavaPLT"] = true,
+			["AH64VRSNotificationAudio"] = true,
+			["AH64VRSNotificationVisual"] = false,
+			["AH64AIIFFColorScheme"] = 0,
+			["AH64TriggerGuardEnable"] = false,
+			["AH64LockoutDetent"] = 1,
+			["AH64AIColorScheme"] = 0,
+			["AH64AIInterfaceColorScheme"] = 0,
+		}, -- end of ["AH-64D_BLK_II"]
+		["Bf-109K-4"] = 
+		{
+			["cameraOrigin"] = 0,
+			["aileronTrim"] = 0,
+			["assistance"] = 100,
+			["CPLocalList"] = "default",
+			["rudderTrim"] = 0,
+			["autoRudder"] = false,
+		}, -- end of ["Bf-109K-4"]
+		["VRFree"] = 
+		{
+			["handUseThrottle"] = false,
+			["handUseStick"] = false,
+			["set_debug"] = false,
+			["enable"] = false,
+			["mouseClickSrc"] = 0,
+		}, -- end of ["VRFree"]
+		["Supercarrier"] = 
+		{
+			["deck_crew"] = true,
+			["enable_FLOLS_overlay"] = true,
+			["messages_enabled"] = true,
+			["simplified_taxi"] = true,
+			["Use_native_ATC_text"] = true,
+			["helpers_enabled"] = true,
+			["velocity_limit_enabled"] = true,
+		}, -- end of ["Supercarrier"]
+		["MosquitoFBMkVI"] = 
+		{
+			["cameraOrigin"] = 0,
+			["assistance"] = 0,
+			["CPLocalList"] = "default",
+			["autoRudder"] = false,
+			["thtldetent"] = 0,
+		}, -- end of ["MosquitoFBMkVI"]
+		["CaptoGlove"] = 
+		{
+			["fingerPinkyBentRight"] = "0",
+			["armBending"] = 60,
+			["shoulderJointX_Right"] = -15,
+			["fingerPinkyStraightRight"] = "1000",
+			["mouseClickSrc"] = 0,
+			["shoulderJointZ_Left"] = 23,
+			["trackerHMDnameRight"] = "DISABLE",
+			["set_attach"] = false,
+			["fingerMiddleBentLeft"] = "0",
+			["gloveRotationPitch_Left"] = 0,
+			["fingerMiddleStraightRight"] = "1000",
+			["yawOffsetGlove_Left"] = 0,
+			["yawOffsetShoulder_Right"] = 0,
+			["fingerThumbStraightLeft"] = "1000",
+			["gloveOffsetY_Right"] = 0,
+			["gloveOffsetX_Left"] = 0,
+			["shoulderJointY_Left"] = -23,
+			["gloveRotationYaw_Right"] = 0,
+			["trackerHMDnameLeft"] = "DISABLE",
+			["set_symmetrically"] = false,
+			["fingerIndexStraightRight"] = "1000",
+			["pitchOffsetGlove_Right"] = 0,
+			["fingerIndexBentRight"] = "0",
+			["gloveOffsetZ_Right"] = 0,
+			["shoulderJointZ_Right"] = 23,
+			["useHMDControl"] = false,
+			["pitchOffsetShoulder_Left"] = 0,
+			["fingerMiddleStraightLeft"] = "1000",
+			["pitchOffsetShoulder_Right"] = 0,
+			["fingerRingStraightLeft"] = "1000",
+			["fingerThumbBentRight"] = "0",
+			["shoulderJointX_Left"] = -15,
+			["enable"] = false,
+			["gloveOffsetY_Left"] = 0,
+			["fingerMiddleBentRight"] = "0",
+			["fingerRingBentLeft"] = "0",
+			["forearmLength_Right"] = 30,
+			["fingerThumbStraightRight"] = "1000",
+			["gloveOffsetZ_Left"] = 0,
+			["shoulderLength_Right"] = 40,
+			["fingerPinkyStraightLeft"] = "1000",
+			["gloveRotationYaw_Left"] = 0,
+			["gloveRotationPitch_Right"] = 0,
+			["forearmLength_Left"] = 30,
+			["set_debug"] = false,
+			["useBending"] = false,
+			["fingerRingBentRight"] = "0",
+			["shoulderJointY_Right"] = -23,
+			["gloveRotationRoll_Left"] = 0,
+			["fingerIndexBentLeft"] = "0",
+			["shoulderLength_Left"] = 40,
+			["yawOffsetShoulder_Left"] = 0,
+			["fingerRingStraightRight"] = "1000",
+			["fingerIndexStraightLeft"] = "1000",
+			["yawOffsetGlove_Right"] = 0,
+			["gloveOffsetX_Right"] = 0,
+			["pitchOffsetGlove_Left"] = 0,
+			["fingerThumbBentLeft"] = "0",
+			["gloveRotationRoll_Right"] = 0,
+			["fingerPinkyBentLeft"] = "0",
+		}, -- end of ["CaptoGlove"]
+		["FC3"] = 
+		{
+			["CPLocalList_Su-25"] = "default",
+			["CPLocalList_Su-27"] = "default",
+			["CPLocalList_A-10A"] = "default",
+			["CPLocalList_Su-33"] = "default",
+			["CPLocalList_F-15C"] = "default",
+			["CPLocalList_MiG-29A"] = "default",
+			["CPLocalList_J-11A"] = "default",
+			["CPLocalList_MiG-29G"] = "default",
+			["CPLocalList_MiG-29S"] = "default",
+		}, -- end of ["FC3"]
+		["F-15C"] = 
+		{
+			["CPLocalList"] = "default",
+		}, -- end of ["F-15C"]
+		["MiG-21Bis"] = 
+		{
+			["Shake"] = 100,
+			["Engine"] = false,
+			["Pitot"] = false,
+			["Experimental"] = false,
+			["CPLocalList"] = "default",
+			["Reticle"] = false,
+			["Freeze"] = false,
+		}, -- end of ["MiG-21Bis"]
+		["F-5E-3"] = 
+		{
+			["JoystickMode"] = 0,
+			["SightCamera"] = 1,
+			["CPLocalList"] = "default",
+			["aiHelper"] = false,
+		}, -- end of ["F-5E-3"]
+		["AH-6J"] = 
+		{
+			["AH6PedalButtonSensitivity"] = 0.15,
+			["AH6TrimmingMethod"] = 0,
+			["AH6PedalTrim"] = false,
+			["AH6TrimFade"] = 100,
+			["AH6AimingMarkOffset"] = 0,
+			["AH6CollectiveButtonSensitivity"] = 0.15,
+			["AH6CyclicButtonSensitivity"] = 0.15,
+			["AH6AimingMark"] = false,
+			["AH6ShowCrewStatus"] = true,
+			["AH6ShowControls"] = true,
+		}, -- end of ["AH-6J"]
+		["MiG-29-Fulcrum"] = 
+		{
+			["ThrottleAutoLatch"] = true,
+			["MiG29AvionicsLanguage"] = 1,
+			["MiG29HUDLanguage"] = 1,
+			["CPLocalList"] = "english",
+			["MiG29AvionicsPreset"] = 2,
+			["MiG29HmdAnimationSKAB"] = true,
+			["MiG29SensitivityTDC"] = 15,
+			["MiG29HmdMonocleVisible"] = true,
+			["MiG29HmdEye"] = 1,
+			["MiG29AvionicsUnits"] = 1,
+		}, -- end of ["MiG-29-Fulcrum"]
+		["F-4E-45MC"] = 
+		{
+			["AFTERBURNER_DETENT_VALUE"] = 84,
+			["AFCS_PITCH_BREAKOUT_DEADZONE"] = 3,
+			["PERSISTENT_AIRCRAFT"] = false,
+			["JESTER_LANDING_CALLOUTS"] = true,
+			["RADAR_PERFORMANCE_MODE"] = true,
+			["AFCS_ROLL_BREAKOUT_DEADZONE"] = 2,
+			["FFB_GAIN_PITCH"] = 100,
+			["COMBINED_RADAR_CURSOR_AND_HAND_CONTROL"] = false,
+			["UI_OFFSET"] = 0,
+			["STICK_FORCE_LIMIT_VALUE"] = 80,
+			["UI_OFFSET_X"] = 0,
+			["DISABLE_WSO_INPUT"] = false,
+			["UI_OFFSET_Y"] = 0,
+			["RadioMenuPttOptions"] = 0,
+			["UI_ALLOW_HEAD_TRACKING"] = false,
+			["UI_ALLOW_MOUSE_CONTROLS"] = true,
+			["STICK_FORCE_BLENDING"] = false,
+			["AFCS_ROLL_BREAKOUT_DEADZONE_"] = 1,
+			["FFB_GAIN_ROLL"] = 100,
+			["AFCS_PITCH_BREAKOUT_DEADZONE_"] = 2,
+			["UI_RESOLUTION_OVERRIDE"] = false,
+			["UI_ANIM_SPEED"] = 1,
+			["UI_HEAD_TRACKING_MAX_ANGLE"] = 10,
+			["STICK_NEUTRAL_POSITION_SMOOTHING"] = 0.4,
+			["UI_LANGUAGE"] = 0,
+			["UI_HEAD_TRACKING_DEADZONE"] = 0.5,
+			["UI_RESOLUTION_OVERRIDE_WIDTH"] = 1920,
+			["STICK_FORCE_LIMIT"] = false,
+			["UI_DOMAIN_ACCESS_TYPE"] = 2,
+			["FFB_FORCE_OFF"] = false,
+			["UI_RESOLUTION_OVERRIDE_HEIGHT"] = 1080,
+			["UI_HEAD_TRACKING_ORIGIN_ANGLE_Y_OFFSET"] = 0,
+			["AFTERBURNER_DETENT_DEADZONE"] = 10,
+			["UI_HEAD_TRACKING_TYPE"] = 0,
+			["LOWER_SIMULATION_UPDATE_RATE"] = true,
+			["UI_THEME_TYPE"] = 0,
+			["LOWER_UI_UPDATERATE"] = true,
+		}, -- end of ["F-4E-45MC"]
+		["SA342"] = 
+		{
+			["ControlsDisplayLocation"] = 2,
+			["StickRollCurve"] = 0,
+			["VibrationRate"] = 52,
+			["PedalTrimType"] = 1,
+			["PreloadWaypoints"] = true,
+			["MINIGUN_JOY"] = false,
+			["StickPitchCurve"] = 0,
+			["HOT_MIC"] = false,
+			["CPLocalListMG"] = "default",
+			["CyclicTrimType"] = 1,
+			["MiniStick"] = true,
+			["FFB_TOGGLE"] = false,
+			["VR_DECOUPLE"] = false,
+			["CPLocalListL"] = "default",
+			["EngineBreak"] = true,
+			["CPLocalList"] = "default",
+		}, -- end of ["SA342"]
+		["MiG-29"] = 
+		{
+			["CPLocalList_MiG-29S"] = "default",
+			["CPLocalList_MiG-29G"] = "default",
+			["CPLocalList_MiG-29A"] = "default",
+		}, -- end of ["MiG-29"]
+		["OH58D"] = 
+		{
+			["CyclicTrimType"] = 1,
+			["FFBForce"] = 100,
+			["ControlsDisplayLocation"] = 0,
+			["PedalTrimType"] = 0,
+			["ThrottleOpt"] = 0,
+			["ODADisplay"] = 0,
+			["CockpitVibration"] = 100,
+		}, -- end of ["OH58D"]
+		["C-130J"] = 
+		{
+			["RT_CHECK"] = true,
+			["ECBS_PULLED_COLD"] = true,
+		}, -- end of ["C-130J"]
+		["Tacview"] = 
+		{
+			["tacviewRealTimeTelemetryPassword"] = "",
+			["tacviewSinglePlayerFlights"] = 0,
+			["tacviewPlaybackDelay"] = 600,
+			["tacviewMultiplayerFlightsAsClient"] = 1,
+			["tacviewModuleEnabled"] = true,
+			["tacviewDebugMode"] = 0,
+			["tacviewRemoteControlPort"] = "42675",
+			["tacviewRealTimeTelemetryEnabled"] = true,
+			["tacviewMultiplayerFlightsAsHost"] = 0,
+			["tacviewTerrainExport"] = 0,
+			["tacviewRealTimeTelemetryPort"] = "42676",
+			["tacviewRemoteControlEnabled"] = false,
+			["tacviewBookmarkShortcut"] = 0,
+			["tacviewAutoDiscardFlights"] = 60,
+			["tacviewFlightDataRecordingEnabled"] = true,
+			["tacviewRemoteControlPassword"] = "",
+			["tacviewExportPath"] = "",
+		}, -- end of ["Tacview"]
+		["DCS-SRS"] = 
+		{
+			["srsOverlayHelpTextEnabled"] = false,
+			["srsOverlayEnabled"] = true,
+			["srsAutoLaunchEnabled"] = true,
+			["srsOverlayCompactModeEnabled"] = true,
+		}, -- end of ["DCS-SRS"]
+		["UH-60L"] = 
+		{
+			["pedalTrimOption"] = true,
+			["aimingMarkRemove"] = false,
+			["infosOption"] = true,
+		}, -- end of ["UH-60L"]
+		["F/A-18C"] = 
+		{
+			["abDetent"] = 0,
+			["canopyReflections"] = 0,
+			["hmdEye"] = 1,
+			["CPLocalList"] = "default",
+			["F18RealisticTDC"] = true,
+			["mfdReflections"] = 0,
+		}, -- end of ["F/A-18C"]
+		["Hercules"] = 
+		{
+			["NWS_Coupled_Separate_Input_Device"] = false,
+		}, -- end of ["Hercules"]
+		["TF-51D"] = 
+		{
+			["assistance"] = 100,
+			["CPLocalList"] = "default",
+			["autoRudder"] = true,
+		}, -- end of ["TF-51D"]
+		["Ka-50"] = 
+		{
+			["Ka50TrimmingMethod"] = 0,
+			["Ka50RudderTrimmer"] = false,
+			["hmdEye"] = 1,
+			["CPLocalList"] = "default",
+			["helmetCircleDisplacement"] = 11,
+		}, -- end of ["Ka-50"]
+		["OH-6A"] = 
+		{
+			["OH6TrimFade"] = 100,
+			["OH6ShowControls"] = true,
+			["OH6PedalButtonSensitivity"] = 0.15,
+			["OH6PedalTrim"] = false,
+			["OH6TrimmingMethod"] = 0,
+			["OH6CollectiveButtonSensitivity"] = 0.15,
+			["OH6CyclicButtonSensitivity"] = 0.15,
+			["OH6AimingMarkOffset"] = 0,
+			["OH6AimingMark"] = false,
+			["OH6ShowCrewStatus"] = true,
+		}, -- end of ["OH-6A"]
+		["Su-25"] = 
+		{
+			["CPLocalList"] = "default",
+		}, -- end of ["Su-25"]
+		["LeapMotion"] = 
+		{
+			["handUseThrottle"] = false,
+			["handsHorizontalShift"] = 0,
+			["enable"] = false,
+			["set_debug"] = false,
+			["handUseStick"] = false,
+			["mouseClickSrc"] = 0,
+		}, -- end of ["LeapMotion"]
+		["A-10A"] = 
+		{
+			["CPLocalList"] = "default",
+		}, -- end of ["A-10A"]
+		["FW-190D9"] = 
+		{
+			["assistance"] = 100,
+			["CPLocalList"] = "default",
+			["autoRudder"] = false,
+		}, -- end of ["FW-190D9"]
+		["Mirage-F1"] = 
+		{
+			["F1SimplifiedGearLever"] = false,
+			["F1RadioSelBoxVOR"] = 0,
+			["F1RadioSelBoxMIS"] = 50,
+			["F1MuffledFuelCounter"] = true,
+			["F1RadarCoverRemovedDefault"] = true,
+			["F1DelayedOilWarning"] = true,
+			["F1ALR300VoiceLang"] = 3,
+			["F1Mode4IFFInstalled"] = true,
+			["CPLocalList_F1EE"] = "default",
+			["F1RadioSelBoxU"] = 100,
+			["F1FFBARTHUR"] = 60,
+			["F1StickFullRange"] = true,
+			["F1MinFFBPitch"] = 80,
+			["CPLocalList_F1CE"] = "default",
+			["CPLocalList_F1BE"] = "default",
+			["F1MinFFBRoll"] = 50,
+			["F1StickForcesEmulation"] = false,
+			["F1RadioSelBoxUV"] = 100,
+			["F1DisableFFB"] = true,
+			["F1SelectedABDetentPos"] = 59,
+			["F1RadioSelBoxTAC"] = 0,
+			["F1SimplifiedFiringSafety"] = true,
+			["F1RadioSelBoxMKRTP"] = 50,
+			["F1MaxFFBPitch"] = 100,
+			["F1BEVoiceChatIntercomHotMic"] = true,
+			["F1RadioSelBoxMRKTP"] = 50,
+			["F1FFBShake"] = 0,
+			["F1VMSDisableSubtitles"] = true,
+			["F1MaxFFBRoll"] = 100,
+			["F1RadioSelBoxRAPCME"] = 50,
+			["F1AutoCounterSet"] = true,
+		}, -- end of ["Mirage-F1"]
+		["F-5E-3_FC"] = 
+		{
+			["JoystickMode"] = 0,
+			["CPLocalList"] = "default",
+		}, -- end of ["F-5E-3_FC"]
+		["UltraLeap"] = 
+		{
+			["handOffsetY"] = 0,
+			["enable"] = false,
+			["handUseThrottle"] = false,
+			["handOffsetZ"] = 0,
+			["handUseStick"] = false,
+			["handOffsetX"] = 0,
+			["set_debug"] = false,
+			["mouseClickSrc"] = 0,
+		}, -- end of ["UltraLeap"]
+		["F-86F_FC"] = 
+		{
+			["CPLocalList"] = "default",
+			["NoseWheelSteeringSimpleBehaviourF86"] = true,
+			["landSeatAdjustF86"] = true,
+		}, -- end of ["F-86F_FC"]
+		["F-14"] = 
+		{
+			["JESTER_HeadMenu"] = true,
+			["FFB_TRIM"] = false,
+			["JESTER_LandingCallouts"] = true,
+			["AB_GATE"] = false,
+			["JESTER_Camera"] = true,
+			["RadioMenuPttOptions"] = 0,
+			["TID_A2G"] = true,
+			["WEAP_OFF_GUN"] = false,
+			["WEAP_UP_SPPH"] = false,
+			["AOA_BUFFET"] = false,
+			["SWEEP_HANDLE_RAISED_COND"] = false,
+			["EXT_LIGHT_CATAPULT"] = true,
+			["JESTER_SwitchPDSTTToPSTT"] = true,
+			["AFTERBURNER_DETENT_VALUE"] = 70,
+			["AFTERBURNER_DETENT_DEADZONE"] = 10,
+		}, -- end of ["F-14"]
+		["F-16C"] = 
+		{
+			["deadzoneValue"] = 100,
+			["hmdEye"] = 1,
+			["CPLocalList"] = "default",
+			["rollForceStickGradient"] = 1,
+			["abDetent"] = 0,
+			["canopyReflections"] = 0,
+			["pitchForceStickGradient"] = 1,
+			["rollDeadzoneValue"] = 5.9,
+			["mfdReflections"] = 0,
+			["forceStickGradient"] = 1,
+			["canopyTint"] = 1,
+			["pitchDeadzoneValue"] = 4.375,
+		}, -- end of ["F-16C"]
+		["Su-27"] = 
+		{
+			["CPLocalList"] = "default",
+		}, -- end of ["Su-27"]
+		["Mi-24P"] = 
+		{
+			["CPLocalList"] = "default",
+			["Mi24AIColorScheme"] = 0,
+			["Mi24AIHideBoxes"] = false,
+			["Mi24AIVoiceLanguage"] = 0,
+			["controlHelperMi24"] = false,
+			["Mi24AutoHandover"] = true,
+			["Mi24PedalsInputSensitivity"] = 24,
+			["Mi24StickTrimMethod"] = 0,
+			["Mi24CockpitShake"] = 50,
+			["Mi24PedalsTrimButton"] = 1,
+			["Mi24PedalsMicroswitchLogic"] = 1,
+			["Aiming_mark"] = false,
+			["collectiveDisengage"] = 1,
+			["collectiveBrake"] = 0,
+			["SPOVolume"] = 100,
+			["Mi24PedalsTrimMode"] = 0,
+			["Mi24PedalsAutoMove"] = true,
+			["weapTooltipsMi24"] = true,
+		}, -- end of ["Mi-24P"]
+		["MiG-15bis_FC"] = 
+		{
+			["autoLeanToAimMiG15"] = true,
+			["CPLocalList"] = "default",
+		}, -- end of ["MiG-15bis_FC"]
+		["A-4E-C"] = 
+		{
+			["cssActivate"] = 15,
+			["wheelBrakeAssist"] = false,
+			["customPitchPressure"] = 50,
+			["customRudderPressure"] = 50,
+			["throttleAcceleration"] = 50,
+			["customRollPressure"] = 50,
+			["throttleRate"] = 1,
+			["customRudderRelease"] = 100,
+			["oldRadar"] = false,
+			["cockpitShake"] = 100,
+			["customRollRelease"] = 100,
+			["customPitchRelease"] = 0,
+			["trimSpeedPitch"] = 100,
+			["trimSpeedRoll"] = 100,
+			["trimSpeedRudder"] = 100,
+		}, -- end of ["A-4E-C"]
+		["M-2000C"] = 
+		{
+			["EZ_LAUNCH_ALERT"] = true,
+			["CPLocalList"] = "English",
+			["THROTTLE_CO_DETENT"] = 10,
+			["RADIO_PTTMENU"] = true,
+			["REAL_FREQ_REP"] = true,
+			["ENGINE_LOG"] = false,
+			["UNI_ALIGNED"] = true,
+			["VTB_FOV_ENABLE"] = true,
+			["RAND_RDR_CHANNEL"] = true,
+			["RADAR_CLUTTERQMC"] = true,
+			["VTB_FOV_HEIGHT"] = 150,
+			["VTB_FOV_SIZE"] = 130,
+			["PITCH_LIMIT_MODE"] = 1,
+			["COCKPIT_WEAR"] = 30,
+			["VTB_ENLARGE"] = 15,
+			["UNI_NODRIFT"] = true,
+			["FUEL_DETOT_AUTO"] = true,
+			["REFUEL_HACK"] = true,
+			["THROTTLE_AB_DETENT"] = 90,
+			["MW_KNOBS_SPEED"] = 0,
+			["PITCH_ELASTIC_LIMIT"] = 80,
+			["RADAR_MAPOBJECTS"] = true,
+			["PCN_DIGIT_MSG"] = false,
+		}, -- end of ["M-2000C"]
+		["F-86F"] = 
+		{
+			["landSeatAdjustF86"] = true,
+			["aiHelper"] = false,
+			["CPLocalList"] = "default",
+			["NoseWheelSteeringSimpleBehaviourF86"] = true,
+			["gunCamera"] = 0,
+		}, -- end of ["F-86F"]
+		["Ka-50_3"] = 
+		{
+			["Ka50TrimmingMethod"] = 0,
+			["Ka50RudderTrimmer"] = false,
+			["hmdEye"] = 1,
+			["Ka50PedalsYawReqReset"] = false,
+			["CPLocalList"] = "english",
+			["helmetCircleDisplacement"] = 11,
+		}, -- end of ["Ka-50_3"]
+		["CA"] = 
+		{
+			["kompass_options"] = 1,
+			["ground_aim_helper"] = true,
+			["ground_platform_shake"] = true,
+			["ground_target_info"] = true,
+			["ground_isometric"] = true,
+			["ground_engine_autostart"] = true,
+			["ground_automatic"] = true,
+			["automatic_clutch"] = true,
+		}, -- end of ["CA"]
+		["AJS37"] = 
+		{
+			["CPLocalList"] = "Imperial stickers",
+			["CK37REFCodeSel"] = 0,
+		}, -- end of ["AJS37"]
+		["CH-47F"] = 
+		{
+			["gunnerAim"] = 0,
+			["PedalsTrimMethod"] = 0,
+			["eclDetent"] = 1,
+			["StickTrimMethod"] = 0,
+			["GroundDetent"] = true,
+			["CPLocalList"] = "default",
+			["trimmingMethod"] = 0,
+			["collectiveBrake"] = 0,
+		}, -- end of ["CH-47F"]
+		["UH-1H"] = 
+		{
+			["UHRudderTrimmer"] = false,
+			["UH1HThrottleFullRange"] = false,
+			["autoPilot"] = true,
+			["UHTrimmingMethod"] = 0,
+			["UH1HThrottleDetent"] = 0,
+			["CPLocalList"] = "default",
+			["weapTooltips"] = true,
+			["UH1HCockpitShake"] = 50,
+		}, -- end of ["UH-1H"]
+		["Su-33"] = 
+		{
+			["CPLocalList"] = "default",
+		}, -- end of ["Su-33"]
+	}, -- end of ["plugins"]
+	["format"] = 1,
+	["sound"] = 
+	{
+		["main_output"] = "{0.0.0.00000000}.{d61cff22-a6e2-4cb8-b4cd-1941375174d3}",
+		["FakeAfterburner"] = true,
+		["volume"] = 27,
+		["headphones_on_external_views"] = true,
+		["subtitles"] = true,
+		["voiceChatInVolume"] = 51,
+		["world"] = 100,
+		["hear_in_helmet"] = true,
+		["hp_output"] = "{0.0.0.00000000}.{d61cff22-a6e2-4cb8-b4cd-1941375174d3}",
+		["music"] = 20,
+		["main_layout"] = "",
+		["headphones"] = 100,
+		["cockpit"] = 82,
+		["voice_chat_output"] = "{0.0.0.00000000}.{fbe6b13f-624e-48f6-b87f-17b136022e21}",
+		["voice_chat"] = false,
+		["GBreathEffect"] = true,
+		["radioSpeech"] = true,
+		["switches"] = 100,
+		["play_audio_while_minimized"] = false,
+		["voiceChatInSensitivity"] = -50,
+		["microphone_use"] = 2,
+		["voice_chat_input"] = "",
+		["gui"] = 100,
+	}, -- end of ["sound"]
+	["views"] = 
+	{
+		["cockpit"] = 
+		{
+			["reflections"] = true,
+			["mirrorsSequentialRendering"] = true,
+			["avionicsMFDEveryFrame"] = false,
+			["mirrors"] = false,
+			["mirrorsEveryFrame"] = false,
+			["mirrorsResolution"] = 1,
+			["avionics"] = 3,
+		}, -- end of ["cockpit"]
+	}, -- end of ["views"]
+} -- end of options

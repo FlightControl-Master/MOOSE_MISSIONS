@@ -1,0 +1,17 @@
+dictionary = 
+{
+	["DictKey_ActionText_10"] = "",
+	["DictKey_descriptionNeutralsTask_4"] = "",
+	["DictKey_sortie_5"] = "RedGCI - 020 - 2v2",
+	["DictKey_descriptionText_1"] = "Warsaw Pact style GCI with MOOSE REDGCI2v2: a pair of MiG-29 against one or two targets.\
+\
+Each fighter has its own controller and frequency. The pair gets a tactic (pincer, high-low, stagger, trail, giraffe) and splits about 60 km out; the wingman is only cleared to fire when he is clear of the lead's shot line.\
+\
+F10 > RedGCI Demo > 2v2 or 2v1 spawns two MiG-29 over Nalchik and F-4E from the south.",
+	["DictKey_descriptionBlueTask_3"] = "",
+	["DictKey_ActionText_8"] = "",
+	["DictKey_ActionText_7"] = "RedGCI 2v2 demo started. F10 > RedGCI Demo.",
+	["DictKey_descriptionRedTask_2"] = "Watch the AI pair (F10 map), or listen in: lead on channel 2 = 125 AM, wingman on channel 3 = 125.5 AM.\
+\
+Radio presets: channel 1 = 124 AM, channels 2-11 = GCI 125.0 to 129.5 AM in 0.5 MHz steps. The GCI announces your channel on channel 1.",
+} -- end of dictionary
